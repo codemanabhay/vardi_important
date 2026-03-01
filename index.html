@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Vardi Path - UP Police Constable Prep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+          font-family: 'Inter', sans-serif; 
+          -webkit-tap-highlight-color: transparent; 
+          overflow-x: hidden;
+        }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.1); border-radius: 20px; }
+        
+        @keyframes bounce-subtle {
+          0%, 100% { transform: scale(1); }
+          50% { transform: scale(1.05); }
+        }
+        .animate-bounce-subtle {
+          animation: bounce-subtle 0.3s ease-in-out;
+        }
+
+        @keyframes pulse-tactical {
+          0% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4); transform: scale(1); }
+          50% { box-shadow: 0 0 40px 10px rgba(79, 70, 229, 0.6); transform: scale(1.03); }
+          100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0); transform: scale(1); }
+        }
+        .animate-pulse-tactical {
+          animation: pulse-tactical 1s infinite;
+        }
+
+        @keyframes slide-up-glow {
+          from { transform: translateY(100%); opacity: 0; }
+          to { transform: translateY(0); opacity: 1; }
+        }
+        .animate-slide-up-glow {
+          animation: slide-up-glow 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Responsive scaling for large rounded corners */
+        @media (max-width: 768px) {
+          .rounded-\[6rem\] { border-radius: 2.5rem !important; }
+          .rounded-\[5rem\] { border-radius: 2rem !important; }
+          .rounded-\[4rem\] { border-radius: 1.5rem !important; }
+          .p-32 { padding: 2rem !important; }
+          .p-24 { padding: 1.5rem !important; }
+          .text-9xl { font-size: 4rem !important; }
+          .text-8xl { font-size: 3.5rem !important; }
+          .text-7xl { font-size: 3rem !important; }
+          .text-6xl { font-size: 2.5rem !important; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.3.0",
+    "recharts": "https://esm.sh/recharts@2.12.7?external=react,react-dom",
+    "react/": "https://esm.sh/react@19.0.0/",
+    "react-dom/": "https://esm.sh/react-dom@19.0.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>

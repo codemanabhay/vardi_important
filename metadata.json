@@ -1,0 +1,9 @@
+{
+  "name": "Vardi Path: UP Police Constable Prep",
+  "description": "A comprehensive preparation platform for the UP Police Constable exam featuring AI-powered daily questions, performance tracking, and weekly full-length mock tests.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
